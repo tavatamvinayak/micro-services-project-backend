@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "gateway/app.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "captain/app.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "ride/app.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "user/app.js",
+      "use": "@vercel/node"
+    }
+  ]
+}
